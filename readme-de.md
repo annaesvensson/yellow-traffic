@@ -1,6 +1,6 @@
 # Traffic 1.0.3
 
-Zugriffsanalysen aus Logdateien erstellen. Entwickelt von Anna Svensson.
+Zugriffsanalysen aus Logdateien erstellen. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 

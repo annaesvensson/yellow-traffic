@@ -1,6 +1,6 @@
 # Traffic 1.0.3
 
-Create traffic analytics from log files. Developed by Anna Svensson.
+Create traffic analytics from log files. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 

@@ -1,6 +1,6 @@
 # Traffic 1.0.3
 
-Skapa trafikanalyser från loggfiler. Utvecklad av Anna Svensson.
+Skapa trafikanalyser från loggfiler. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 
