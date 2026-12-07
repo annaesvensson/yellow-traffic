@@ -80,5 +80,3 @@ Die folgenden Einstellungen können in der Datei `system/extensions/yellow-syste
 `referring` = Liste der verweisenden Webseiten  
 `missing` = Liste der fehlenden Dateien  
 `error` = Liste der Fehlerseiten  
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).

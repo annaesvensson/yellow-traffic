@@ -80,5 +80,3 @@ The following settings can be configured in file `system/extensions/yellow-syste
 `referring` = list of referring sites  
 `missing` = list of missing pages  
 `error` = list of error pages  
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).

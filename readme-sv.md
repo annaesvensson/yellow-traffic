@@ -80,5 +80,3 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 `referring` = lista över refererande webbplatser  
 `missing` = lista över saknade sidor  
 `error` = lista över felsidor  
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).
