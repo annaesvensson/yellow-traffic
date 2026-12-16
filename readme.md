@@ -10,7 +10,7 @@ Create traffic analytics from log files. Extension for Yellow. Developed by Anna
 
 ## How to create traffic analytics
 
-You can create traffic analytics at the [command line](https://github.com/annaesvensson/yellow-core). This allows you to evaluate page views, popular content, popular downloads and search queries. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php traffic`, you can add optional days, date and location. This will create traffic analytics and show them on screen.
+You can create traffic analytics at the [command line](https://github.com/annaesvensson/yellow-install). This allows you to evaluate page views, popular content, popular downloads and search queries. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php traffic`, you can add optional days, date and location. This will create traffic analytics and show them on screen.
 
 ## Examples
 

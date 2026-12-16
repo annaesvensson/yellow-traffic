@@ -10,7 +10,7 @@ Skapa trafikanalyser från loggfiler. Tillägg för Yellow. Utvecklad av Anna Sv
 
 ## Hur man skapar trafikanalyser
 
-Du kan skapa trafikanalyser på [kommandoraden](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md). Detta låter dig utvärdera sidvisningar, populärt innehåll, populära nedladdningar och sökfrågor. Öppna ett terminalfönster. Gå till installationsmappen där filen `yellow.php` finns. Skriv `php yellow.php traffic`, du kan lägga till valfria dagar och plats. Detta kommer att skapa trafikanalyser och visa dem på skärmen.
+Du kan skapa trafikanalyser på [kommandoraden](https://github.com/annaesvensson/yellow-install/tree/main/readme-sv.md). Detta låter dig utvärdera sidvisningar, populärt innehåll, populära nedladdningar och sökfrågor. Öppna ett terminalfönster. Gå till installationsmappen där filen `yellow.php` finns. Skriv `php yellow.php traffic`, du kan lägga till valfria dagar och plats. Detta kommer att skapa trafikanalyser och visa dem på skärmen.
 
 ## Exempel
 

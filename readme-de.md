@@ -10,7 +10,7 @@ Zugriffsanalysen aus Logdateien erstellen. Erweiterung für Yellow. Entwickelt v
 
 ## Wie man Zugriffsanalysen erstellt
 
-Du kannst Zugriffsanalysen in der [Befehlszeile](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md) erstellen. Das gibt dir die Möglichkeit Seitenaufrufe, beliebte Inhalte, beliebte Dateien zum Herunterladen und Suchanfragen auswerten. Öffne ein Terminalfenster. Gehe ins Installations-Verzeichnis, dort wo sich die Datei `yellow.php` befindet. Gib ein `php yellow.php traffic` gefolgt von optionalen Tagen, Datum und Ort. Das erstellt Zugriffsanalysen und zeigt sie auf dem Bildschirm an.
+Du kannst Zugriffsanalysen in der [Befehlszeile](https://github.com/annaesvensson/yellow-install/tree/main/readme-de.md) erstellen. Das gibt dir die Möglichkeit Seitenaufrufe, beliebte Inhalte, beliebte Dateien zum Herunterladen und Suchanfragen auswerten. Öffne ein Terminalfenster. Gehe ins Installations-Verzeichnis, dort wo sich die Datei `yellow.php` befindet. Gib ein `php yellow.php traffic` gefolgt von optionalen Tagen, Datum und Ort. Das erstellt Zugriffsanalysen und zeigt sie auf dem Bildschirm an.
 
 ## Beispiele
 
