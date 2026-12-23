@@ -42,7 +42,7 @@ Creating traffic analytics at the command line, different locations for the curr
 `php yellow.php traffic 30 - /blog/`  
 `php yellow.php traffic 30 - /search/`  
 
-Configuring different traffic analytics in the settings:
+Configuring different traffic analytics in the system settings:
 
 ```
 TrafficAnalytics: view, content, download, search
@@ -50,7 +50,7 @@ TrafficAnalytics: view, content, download, search, referring
 TrafficAnalytics: view, request, download, missing, error
 ```
 
-Configuring different spam filters in the settings:
+Configuring different spam filters in the system settings:
 
 ```
 TrafficSpamFilter: bot|crawler|spider|checker

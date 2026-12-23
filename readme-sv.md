@@ -42,7 +42,7 @@ Skapa trafikanalyser på kommandoraden, olika platser för aktuella datumet:
 `php yellow.php traffic 30 - /blog/`  
 `php yellow.php traffic 30 - /search/`  
 
-Konfigurera olika trafikanalyser i inställningar:
+Konfigurera olika trafikanalyser i systeminställningar:
 
 ```
 TrafficAnalytics: view, content, download, search
@@ -50,7 +50,7 @@ TrafficAnalytics: view, content, download, search, referring
 TrafficAnalytics: view, request, download, missing, error
 ```
 
-Konfigurera olika skräplänkfilter i inställningar:
+Konfigurera olika skräplänkfilter i systeminställningar:
 
 ```
 TrafficSpamFilter: bot|crawler|spider|checker

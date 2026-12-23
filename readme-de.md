@@ -42,7 +42,7 @@ Zugriffsanalysen in der Befehlszeile erstellen, unterschiedliche Orte für das a
 `php yellow.php traffic 30 - /blog/`  
 `php yellow.php traffic 30 - /search/`  
 
-Verschiedene Zugriffsanalysen in den Einstellungen festlegen:
+Verschiedene Zugriffsanalysen in den Systemeinstellungen festlegen:
 
 ```
 TrafficAnalytics: view, content, download, search
@@ -50,7 +50,7 @@ TrafficAnalytics: view, content, download, search, referring
 TrafficAnalytics: view, request, download, missing, error
 ```
 
-Verschiedene Spamfilter in den Einstellungen festlegen:
+Verschiedene Spamfilter in den Systemeinstellungen festlegen:
 
 ```
 TrafficSpamFilter: bot|crawler|spider|checker
